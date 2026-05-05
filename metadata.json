@@ -1,0 +1,8 @@
+{
+  "name": "Fitness Block Akure",
+  "description": "Premium fitness gym in Akure, Nigeria. Modern equipment, professional trainers, and effective weight loss/muscle gain programs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
